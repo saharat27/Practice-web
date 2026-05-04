@@ -1,0 +1,63 @@
+@font-face {
+  font-family: "InterBold";
+  src: url("fonts\static\Inter-Bold.ttf");
+}
+@font-face {
+  font-family: "Inter-Regular";
+  src: url("fonts\static\Inter-Regular.ttf");
+}
+@font-face {
+  font-family: "Inter-SemiBold";
+  src: url("fonts\static\Inter-SemiBold.ttf");
+}
+@font-face {
+  font-family: "Inter-VariableFont_slnt,wght";
+  src: url("fonts\Inter-VariableFont_slnt,wght.ttf");
+}
+ body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #141414;
+    font-family: Arial;
+}
+ .card { 
+    background-color: #1f1f1f; 
+    padding: 30px; 
+    border-radius: 15px; 
+    text-align: center; 
+    width: 300px; 
+    color: white; 
+}
+.card img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+.location {
+    color: hsl(75, 94%, 57%);
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.bio {
+    color: #aaa;
+    font-size: 13px;
+}
+.links a {
+    display: block;
+    background-color: #333333;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    margin: 10px;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.5s;
+}
+.links a:hover {
+    background-color: hsl(75, 94%, 57%);
+    color: black;
+}
